@@ -1,0 +1,12 @@
+---
+title: "lab"
+author: "Freya Sheth"
+date: "2025-11-15"
+output: html_document
+---
+
+```{r setup, include=FALSE}
+library(tm)
+library(e1071)
+library(SnowballC)
+source("helpers.R")
